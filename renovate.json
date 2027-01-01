@@ -26,6 +26,21 @@
       ],
       "groupName": "non-major dependencies",
       "groupSlug": "non-major"
+    },
+    {
+      "description": "personalsite is frozen on Angular 13 (Ricardo, 2027-01-01): no Angular major PRs. Remove this rule to resume migrating.",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "matchPackageNames": [
+        "/^@angular\\//",
+        "/^@angular-eslint\\//",
+        "angular-eslint"
+      ],
+      "enabled": false
     }
   ]
 }
