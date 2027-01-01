@@ -41,6 +41,22 @@
         "angular-eslint"
       ],
       "enabled": false
+    },
+    {
+      "description": "Libraries that need a newer Angular, TypeScript or @angular/fire than the Angular 13 freeze allows (Ricardo, 2027-01-01, AI backlog #474): ngx-quill 17+, @angular-devkit/* 14+, @types/node 13+ (needs TypeScript 4.7+ lib types), firebase 10+ (@angular/fire 7 supports firebase 9 only). Remove this rule with the Angular rule above to resume migrating.",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "matchPackageNames": [
+        "ngx-quill",
+        "/^@angular-devkit\\//",
+        "@types/node",
+        "firebase"
+      ],
+      "enabled": false
     }
   ]
 }
