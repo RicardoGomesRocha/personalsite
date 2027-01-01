@@ -1,0 +1,31 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Nightly dependency updates: Renovate runs from Ricardo's Mac (RicardoGomesRocha/infrastructure scripts/dependency-updates) and only opens PRs; the runner validates each PR locally and merges it when green.",
+  "extends": [
+    "config:recommended",
+    ":disableDependencyDashboard"
+  ],
+  "timezone": "Europe/Lisbon",
+  "labels": [
+    "renovate"
+  ],
+  "automerge": false,
+  "platformAutomerge": false,
+  "prHourlyLimit": 0,
+  "prConcurrentLimit": 10,
+  "commitBody": "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",
+  "packageRules": [
+    {
+      "description": "One PR for all minor, patch, digest and pin updates; each major gets its own PR.",
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "digest",
+        "pin",
+        "pinDigest"
+      ],
+      "groupName": "non-major dependencies",
+      "groupSlug": "non-major"
+    }
+  ]
+}
